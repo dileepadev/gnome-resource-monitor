@@ -21,7 +21,7 @@ Screenshots: dark style, Dash-to-Panel top bar, synthetic data, from an isolated
   "name": "Resource Monitor",
   "description": "Shows real-time CPU, RAM, and network usage in the GNOME top bar, with encrypted data-usage statistics (daily, weekly, monthly, yearly) and an optional monthly data limit.",
   "uuid": "resource-monitor@dileepa.dev",
-  "version-name": "1.1.0",
+  "version-name": "1.1.1",
   "shell-version": [
     "46",
     "50",
@@ -113,7 +113,8 @@ The menu shows how much was downloaded (↓) and uploaded (↑):
   **This Year**, and **All Time**.
 - **Monthly Limit** progress, when a limit is set. You are notified once when
   usage passes the warning threshold (80% by default) and once when it reaches
-  the limit, per billing period.
+  the limit, per billing period. If you raise the
+  limit, you are warned again when usage reaches the new one.
 - **VPN** traffic, shown separately.
 - **Connection Types**: Wi-Fi, Ethernet, and mobile and tethering.
 - **Networks**: usage per connection name (for example the Wi-Fi network),
