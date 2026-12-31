@@ -187,6 +187,15 @@ async function run() {
         capped.recheckCap();
         capped.record(sample({wl0: [3 * MiB, 0]}));
         assert(JSON.stringify(levels) === '[1,2]', `Cap notifications ${JSON.stringify(levels)}`);
+        // Raising the limit warns again when usage reaches the new one (11 MiB used so far).
+        capSettings.values['usage-monthly-cap-gib'] = 20 / 1024;
+        capped.recheckCap();
+        capped.record(sample({wl0: [0, 0]}));
+        capped.recheckCap();
+        capped.record(sample({wl0: [6 * MiB, 0]}));
+        capped.recheckCap();
+        capped.record(sample({wl0: [4 * MiB, 0]}));
+        assert(JSON.stringify(levels) === '[1,2,1,2]', `Raised limit notifications ${JSON.stringify(levels)}`);
         await capped.destroy();
         print('PASS: GJS usage tracker: classification, VPN separation, encrypted saves, load-before-write merge, locked-keyring retry without overwrite, tampered-file protection, reset (including during load), final save on disable, and data-limit notifications.');
     } finally {

@@ -166,8 +166,10 @@ export class UsageTracker {
             this._model.capNotice = {cycle: summary.cycle.from, level};
             this._model.changed = true;
             this._onCapLevel(level, used, cap, summary.cycle);
-        } else if (!sameCycle && notice.cycle) {
-            this._model.capNotice = {cycle: summary.cycle.from, level: 0};
+        } else if (notice.cycle && (!sameCycle || level < notice.level)) {
+            // A new cycle, or a raised limit: warn again when usage gets there.
+            this._model.capNotice = {cycle: summary.cycle.from, level};
+            this._model.changed = true;
         }
     }
 
