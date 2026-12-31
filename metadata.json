@@ -2,7 +2,7 @@
   "name": "Resource Monitor",
   "description": "Shows real-time CPU, RAM, and network usage in the GNOME top bar, with encrypted data-usage statistics (daily, weekly, monthly, yearly) and an optional monthly data limit.",
   "uuid": "resource-monitor@dileepa.dev",
-  "version-name": "1.1.0",
+  "version-name": "1.1.1",
   "shell-version": [
     "46",
     "50",

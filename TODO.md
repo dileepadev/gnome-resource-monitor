@@ -1,5 +1,13 @@
 # TODO
 
+Release v1.1.1 is tracked in [issue #5](https://github.com/dileepadev/gnome-resource-monitor/issues/5).
+
+- [x] Warn again after the monthly data limit is raised.
+- [x] Regression test, version bump, and changelog.
+- [ ] Merge, tag `v1.1.1`, and publish the GitHub release with the ZIP.
+
+## Previous release
+
 Release v1.1.0 is tracked in [issue #3](https://github.com/dileepadev/gnome-resource-monitor/issues/3). All planned work is done and v1.1.0 is released (2026-11-15).
 
 - [x] GNOME 51 support, measurement fixes, and asynchronous sampling.

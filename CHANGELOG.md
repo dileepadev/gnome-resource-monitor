@@ -13,6 +13,18 @@ Changes are organized into the following categories:
 
 ## [Unreleased]
 
+## [v1.1.1] - 2026-12-31
+
+Version 1.1.1. Tracked in [issue #5](https://github.com/dileepadev/gnome-resource-monitor/issues/5).
+
+### Fixed
+
+- Raising the monthly data limit after a limit notification left the rest of the billing period without warnings. The warnings now apply to the new limit.
+
+### Development
+
+- Added a regression check for a raised limit to the usage tracker test.
+
 ## [v1.1.0] - 2026-11-15
 
 Version 1.1.0 (`version-name` in metadata; the integer `version` is managed by extensions.gnome.org). Tracked in [issue #3](https://github.com/dileepadev/gnome-resource-monitor/issues/3).
@@ -105,7 +117,8 @@ Version 1.1.0 (`version-name` in metadata; the integer `version` is managed by e
 <!-- v1.0.0 -->
 <!-- v0.0.1 -->
 
-[Unreleased]: https://github.com/dileepadev/gnome-resource-monitor/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/dileepadev/gnome-resource-monitor/compare/v1.1.1...HEAD
+[v1.1.1]: https://github.com/dileepadev/gnome-resource-monitor/releases/tag/v1.1.1
 [v1.1.0]: https://github.com/dileepadev/gnome-resource-monitor/releases/tag/v1.1.0
 [v1.0.1]: https://github.com/dileepadev/gnome-resource-monitor/releases/tag/v1.0.1
 [v1.0.0]: https://github.com/dileepadev/gnome-resource-monitor/releases/tag/v1.0.0
